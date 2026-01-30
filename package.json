@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy"
+    "deploy": "wrangler deploy",
+    "build": "tsc"
   },
   "dependencies": {
     "hono": "^4.0.0"
@@ -11,6 +12,6 @@
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20240101.0",
     "typescript": "^5.0.0",
-    "wrangler": "^3.0.0"
+    "wrangler": "^3.114.17"
   }
 }
