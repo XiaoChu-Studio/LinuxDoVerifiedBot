@@ -1,0 +1,20 @@
+name = "linuxdo-telegram-bot"
+compatibility_date = "2024-01-01"
+
+[vars]
+# 1. 常规配置 (Public)
+LINUX_DO_AUTH_URL = "https://connect.linux.do/oauth2/authorize"
+LINUX_DO_TOKEN_URL = "https://connect.linux.do/oauth2/token"
+LINUX_DO_USER_URL = "https://connect.linux.do/api/user"
+
+# 2. Worker 地址 (部署后获取)
+# 部署后在 Cloudflare 后台或此处填写，例如 "https://bot.your-name.workers.dev"
+WORKER_URL = "" 
+
+# 3. 敏感信息 (Secrets)
+# 安全建议：强烈建议在 Cloudflare Dashboard (设置 -> 变量和机密) 中添加以下变量，而不是直接写在文件中。
+# 如果你确定不介意将密钥暴露在代码库中，可以取消下方的注释并直接填写。
+
+# TELEGRAM_BOT_TOKEN = "你的_bot_token"
+# LINUX_DO_CLIENT_ID = "你的_client_id"
+# LINUX_DO_CLIENT_SECRET = "你的_client_secret"
