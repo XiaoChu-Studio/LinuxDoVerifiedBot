@@ -1,4 +1,4 @@
-name = "linuxdo-telegram-bot"
+name = "1"
 compatibility_date = "2024-01-01"
 main = "src/index.ts"
 
